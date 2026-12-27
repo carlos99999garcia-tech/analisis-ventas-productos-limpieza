@@ -1,0 +1,10 @@
+# Datos de la empresa: no se publican
+datos/*
+!datos/README.md
+*.csv
+*.xlsx
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
